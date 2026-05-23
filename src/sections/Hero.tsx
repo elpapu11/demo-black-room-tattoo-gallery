@@ -71,7 +71,7 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 max-w-5xl mx-auto px-6 lg:px-8 text-center pt-24 pb-16">
+      <div className="relative z-10 max-w-5xl mx-auto px-6 lg:px-8 text-center pt-24 pb-28 sm:pb-16">
         {/* Microcopy demo */}
         <div className="inline-flex items-center gap-2 mb-10 px-4 py-2 border border-[#8B1E24]/20 bg-[#8B1E24]/5">
           <AlertTriangle size={12} className="text-[#8B1E24]" />
@@ -147,7 +147,7 @@ export default function Hero() {
         </div>
 
         {/* Bottom info */}
-        <div className="mt-20 flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-12 text-[#F2EFEA]/20">
+        <div className="mt-12 sm:mt-20 flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-12 text-[#F2EFEA]/20">
           <span className="font-body text-[10px] tracking-widest uppercase">
             Calle Jerusalen 507, Cercado, Arequipa
           </span>
