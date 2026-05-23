@@ -30,7 +30,7 @@ export default function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+      className="relative min-h-[100dvh] flex items-center justify-center overflow-hidden"
       style={{ backgroundColor: "#050505" }}
     >
       {/* Abstract visual blocks — no IA images, no fake photos */}
@@ -76,7 +76,7 @@ export default function Hero() {
         <div className="inline-flex items-center gap-2 mb-10 px-4 py-2 border border-[#8B1E24]/20 bg-[#8B1E24]/5">
           <AlertTriangle size={12} className="text-[#8B1E24]" />
           <span className="font-body text-[10px] tracking-widest uppercase text-[#8B1E24]/70">
-            Demo visual no oficial — Microdemo privada
+            Demo visual no oficial — Demo privada
           </span>
         </div>
 
