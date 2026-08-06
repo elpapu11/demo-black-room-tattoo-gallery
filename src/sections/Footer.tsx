@@ -59,7 +59,7 @@ export default function Footer() {
         <div className="h-px bg-[#F2EFEA]/5 mb-8" />
 
         {/* Disclaimer */}
-        <div className="flex items-start gap-3 p-5 border border-[#8B1E24]/10 bg-[#8B1E24]/[0.02] mb-8">
+        <div className="hidden items-start gap-3 p-5 border border-[#8B1E24]/10 bg-[#8B1E24]/[0.02] mb-8">
           <AlertTriangle size={14} className="text-[#8B1E24]/50 mt-0.5 flex-shrink-0" />
           <div>
             <span className="font-body text-[10px] tracking-widest uppercase text-[#8B1E24]/60 block mb-1">
@@ -75,7 +75,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom row */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="hidden flex-col sm:flex-row items-center justify-between gap-4">
           <p className="font-body text-[10px] text-[#F2EFEA]/15 tracking-wider">
             &copy; {currentYear} Microdemo privada. No es sitio oficial.
           </p>

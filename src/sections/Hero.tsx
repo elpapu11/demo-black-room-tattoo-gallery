@@ -73,7 +73,7 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 max-w-5xl mx-auto px-6 lg:px-8 text-center pt-24 pb-28 sm:pb-16">
         {/* Microcopy demo */}
-        <div className="inline-flex items-center gap-2 mb-10 px-4 py-2 border border-[#8B1E24]/20 bg-[#8B1E24]/5">
+        <div className="hidden items-center gap-2 mb-10 px-4 py-2 border border-[#8B1E24]/20 bg-[#8B1E24]/5">
           <AlertTriangle size={12} className="text-[#8B1E24]" />
           <span className="font-body text-[10px] tracking-widest uppercase text-[#8B1E24]/70">
             Demo visual no oficial — Demo privada
@@ -159,7 +159,7 @@ export default function Hero() {
       </div>
 
       {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
+      <div className="absolute bottom-8 right-8 hidden lg:flex flex-col items-center gap-2">
         <span className="font-body text-[9px] tracking-widest uppercase text-[#F2EFEA]/15">
           Scroll
         </span>
